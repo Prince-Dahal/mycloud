@@ -7,24 +7,70 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="loginBox" class="card">
-    <h1>My Cloud</h1>
+  <div id="loginBox" class="card login">
+    <h1>☁️ My Cloud</h1>
+    <p class="sub">Log in to see your files</p>
     <input id="email" type="email" placeholder="Email">
     <input id="password" type="password" placeholder="Password">
     <button id="loginBtn">Log in</button>
     <p id="loginMsg" class="error"></p>
   </div>
 
-  <div id="appBox" class="card hidden">
+  <div id="appBox" class="card main hidden">
     <div class="top">
-      <h1>My Files</h1>
+      <h1>☁️ My Cloud</h1>
       <button id="logoutBtn" class="small">Log out</button>
     </div>
-    <input id="fileInput" type="file">
-    <button id="uploadBtn">Upload</button>
-    <progress id="progress" value="0" max="100" class="hidden"></progress>
-    <p id="msg"></p>
-    <ul id="fileList"></ul>
+
+    <div class="tabs">
+      <button class="tab active" data-section="photos">📷 Photos</button>
+      <button class="tab" data-section="videos">🎬 Videos</button>
+      <button class="tab" data-section="files">📄 Files</button>
+      <button class="tab" data-section="about">ℹ️ About</button>
+    </div>
+
+    <div id="filesView">
+      <div class="uploadRow">
+        <input id="fileInput" type="file" multiple>
+        <button id="uploadBtn">Upload</button>
+      </div>
+      <input id="search" type="search" placeholder="Search in this section...">
+      <p id="msg"></p>
+      <div id="fileList" class="grid"></div>
+    </div>
+
+    <div id="aboutView" class="about hidden">
+      <h2>About My Cloud</h2>
+      <p>
+        My Cloud is my own personal online storage. I can upload my photos,
+        videos and files here, then open this website on any phone or laptop
+        and download them again. It works like a pen drive that is always
+        online.
+      </p>
+
+      <h3>What it can do</h3>
+      <ul>
+        <li>Keep photos, videos and documents in three separate sections.</li>
+        <li>Show photo thumbnails and play videos right on the page.</li>
+        <li>Upload many files at once and search by file name.</li>
+        <li>Download or delete any file whenever I want.</li>
+      </ul>
+
+      <h3>How it stays private</h3>
+      <p>
+        Only people who log in with an approved email and password can see
+        or change the files. The files are not public, and download links
+        stop working after a short time.
+      </p>
+
+      <h3>Built with</h3>
+      <p>
+        HTML, CSS and JavaScript for the website, Supabase for login and file
+        storage, and GitHub Pages for hosting.
+      </p>
+
+      <p class="sub">Made by Santosh Sedhain</p>
+    </div>
   </div>
 
   <script type="module" src="app.js"></script>
