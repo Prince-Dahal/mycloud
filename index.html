@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Cloud</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loginBox" class="card">
+    <h1>My Cloud</h1>
+    <input id="email" type="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+    <button id="loginBtn">Log in</button>
+    <p id="loginMsg" class="error"></p>
+  </div>
+
+  <div id="appBox" class="card hidden">
+    <div class="top">
+      <h1>My Files</h1>
+      <button id="logoutBtn" class="small">Log out</button>
+    </div>
+    <input id="fileInput" type="file">
+    <button id="uploadBtn">Upload</button>
+    <progress id="progress" value="0" max="100" class="hidden"></progress>
+    <p id="msg"></p>
+    <ul id="fileList"></ul>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
